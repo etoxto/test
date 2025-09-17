@@ -178,9 +178,9 @@ graph TD
 ```mermaid
 graph LR
   subgraph UI[UI/Frontend]
-    UI1[Экран: Рубежная]
-    UI2[Экран: Тренировка]
-    UI3[Экран: Преподаватель/Отчёты]
+    UI1[Рубежная работа]
+    UI2[Тренировка]
+    UI3[Преподаватель/Отчёты]
   end
 
   subgraph CORE[Сервис]
